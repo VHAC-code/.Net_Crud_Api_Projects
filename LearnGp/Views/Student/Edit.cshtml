@@ -1,0 +1,27 @@
+﻿@model FirstMvcApp.Models.Student
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label>Age</label>
+        <input asp-for="Age" />
+    </div>
+
+    <div>
+        <label>Email</label>
+        <input asp-for="Email" />
+    </div>
+
+    <div>
+        <label>Course</label>
+        <input asp-for="Course" />
+    </div>
+
+    <button type="submit">Update</button>
+</form>

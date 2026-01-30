@@ -1,0 +1,7 @@
+D:\7th sem dsp paper\Hello\Hello\bin\Debug\Hello.exe.config
+D:\7th sem dsp paper\Hello\Hello\bin\Debug\Hello.exe
+D:\7th sem dsp paper\Hello\Hello\bin\Debug\Hello.pdb
+D:\7th sem dsp paper\Hello\Hello\obj\Debug\Hello.csproj.AssemblyReference.cache
+D:\7th sem dsp paper\Hello\Hello\obj\Debug\Hello.csproj.CoreCompileInputs.cache
+D:\7th sem dsp paper\Hello\Hello\obj\Debug\Hello.exe
+D:\7th sem dsp paper\Hello\Hello\obj\Debug\Hello.pdb

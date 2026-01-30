@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+@model FirstMvcApp.Models.Student
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    @* viewbag example *@
+    @* <h2>Hello @ViewBag.Name</h2>
+    <h3>Age : @ViewBag.Age</h3>
+    <h3>City : @ViewBag.City</h3>
+    <ul>
+        @foreach (var skill in ViewBag.Skills)
+        {
+            <li>@skill</li>
+        } </ul>*@
+        @* viewdata example *@
+    @* <h2>Name: @ViewData["Name"]</h2>
+    <h2>City: @ViewData["City"]</h2> *@
+    
+    <h2>Name: @Model.Name</h2>
+    <h2>Age: @Model.Age</h2>
+    <h2>Email: @Model.Email</h2>
+    <h2>Course: @Model.Course</h2>
+
+
+
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>

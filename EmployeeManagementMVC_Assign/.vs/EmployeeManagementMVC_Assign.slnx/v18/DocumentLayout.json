@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Migrations\\20260129094405_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260129094405_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|d:\\7th sem dsp paper\\employeemanagementmvc_assign\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|d:\\7th sem dsp paper\\employeemanagementmvc_assign\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|d:\\7th sem dsp paper\\employeemanagementmvc_assign\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|d:\\7th sem dsp paper\\employeemanagementmvc_assign\\employeemanagementmvc_assign.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|solutionrelative:employeemanagementmvc_assign.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|d:\\7th sem dsp paper\\employeemanagementmvc_assign\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|solutionrelative:views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|d:\\7th sem dsp paper\\employeemanagementmvc_assign\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|solutionrelative:views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|d:\\7th sem dsp paper\\employeemanagementmvc_assign\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|d:\\7th sem dsp paper\\employeemanagementmvc_assign\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|solutionrelative:views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|d:\\7th sem dsp paper\\employeemanagementmvc_assign\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|d:\\7th sem dsp paper\\employeemanagementmvc_assign\\validations\\customdobvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|solutionrelative:validations\\customdobvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|d:\\7th sem dsp paper\\employeemanagementmvc_assign\\validations\\customdojvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52AD31F8-8D7C-4C32-BA4D-BA84B769F5A1}|EmployeeManagementMVC_Assign.csproj|solutionrelative:validations\\customdojvalidation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260129094405_InitialCreate.cs",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Migrations\\20260129094405_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260129094405_InitialCreate.cs",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Migrations\\20260129094405_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260129094405_InitialCreate.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:44:06.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:30:40.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-29T09:28:28.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:24:14.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeManagementMVC_Assign",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\EmployeeManagementMVC_Assign.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagementMVC_Assign.csproj",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\EmployeeManagementMVC_Assign.csproj",
+              "RelativeToolTip": "EmployeeManagementMVC_Assign.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-29T09:23:34.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employee\\Edit.cshtml",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T05:50:19.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomDOJValidation.cs",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Validations\\CustomDOJValidation.cs",
+              "RelativeDocumentMoniker": "Validations\\CustomDOJValidation.cs",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Validations\\CustomDOJValidation.cs",
+              "RelativeToolTip": "Validations\\CustomDOJValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T05:24:18.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomDOBValidation.cs",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Validations\\CustomDOBValidation.cs",
+              "RelativeDocumentMoniker": "Validations\\CustomDOBValidation.cs",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Validations\\CustomDOBValidation.cs",
+              "RelativeToolTip": "Validations\\CustomDOBValidation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T05:23:33.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employee\\Index.cshtml",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T04:46:26.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employee\\Create.cshtml",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T12:10:16.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAgwGoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T11:56:04.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "D:\\7th sem dsp paper\\EmployeeManagementMVC_Assign\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T11:52:07.865Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

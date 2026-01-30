@@ -1,0 +1,64 @@
+﻿@* @model List<EmployeeManagementMVC.Models.Employee>
+
+<h2>Employee List</h2>
+
+<a href="/Employee/Create">Add New Employee</a>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>DOB</th>
+        <th>DOJ</th>
+        <th>Salary</th>
+        <th>Department</th>
+    </tr>
+
+    @foreach (var e in Model)
+    {
+        <tr>
+            <td>@e.Id</td>
+            <td>@e.Name</td>
+            <td>@e.DateOfBirth.ToShortDateString()</td>
+            <td>@e.DateOfJoining.ToShortDateString()</td>
+            <td>@e.Salary</td>
+            <td>@e.Department</td>
+        </tr>
+    }
+</table> *@
+
+@model List<EmployeeManagementMVC.Models.Employee>
+
+<h2>Employee List</h2>
+
+<a href="/Employee/Create">Add New Employee</a>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>DOB</th>
+        <th>DOJ</th>
+        <th>Salary</th>
+        <th>Dept</th>
+        <th>Action</th>
+    </tr>
+
+    @foreach (var e in Model)
+    {
+        <tr>
+            <td>@e.Id</td>
+            <td>@e.Name</td>
+            <td>@e.DateOfBirth.ToShortDateString()</td>
+            <td>@e.DateOfJoining.ToShortDateString()</td>
+            <td>@e.Salary</td>
+            <td>@e.Department</td>
+            <td>
+                <a href="/Employee/Edit/@e.Id">Edit</a> |
+                <a href="/Employee/Delete/@e.Id"
+                   onclick="return confirm('Are you sure?')">Delete</a>
+            </td>
+        </tr>
+    }
+</table>
+
